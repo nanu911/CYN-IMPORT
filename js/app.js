@@ -49,7 +49,17 @@
   if ($("contact-list")) {
     const items = [];
     if (SITE.ciudad) items.push("📍 " + esc(SITE.ciudad));
-    if (SITE.email) items.push("✉️ " + esc(SITE.email));
+
+    // Instagram (usa SITE.instagram; si no existe, usa el link viejo guardado en SITE.email)
+    const ig = SITE.instagram || SITE.email;
+    if (ig && /^https?:\/\//i.test(ig)) {
+      const handle = "@" + ig.replace(/\/+$/, "").split("/").pop().split("?")[0];
+      items.push(
+        '<i class="fa-brands fa-instagram ic" aria-hidden="true"></i> ' +
+        '<a href="' + esc(ig) + '" target="_blank" rel="noopener">' + esc(handle) + '</a>'
+      );
+    }
+
     if (SITE.whatsapp) items.push("📱 +" + esc(SITE.whatsapp));
     $("contact-list").innerHTML = items.map(i => "<li>" + i + "</li>").join("");
   }
