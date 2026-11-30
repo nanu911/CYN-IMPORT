@@ -223,7 +223,7 @@
   {
     "id": 205,
     "name": "CESTO INTELIGENTE 13LT",
-    "category": "HOGAR",
+    "category": "BAÑO",
     "description": "Diseño compacto, ideal para baño, cocina u oficina.\nCon tapa para mantener los residuos fuera de vista.\n✅  Disponible en blanco y negro.",
     "price": 33999,
     "old_price": null,
@@ -405,7 +405,7 @@
   {
     "id": 191,
     "name": "CANASTO DECO CLÁSICO",
-    "category": "HOGAR",
+    "category": "ACCESORIOS",
     "description": "- Multiuso, Con asas incorporadas\n- ⁠Resistente y duradero\n- Perfecto para baño, cocina, lavadero y más",
     "price": 8000,
     "old_price": null,
@@ -795,7 +795,7 @@
   {
     "id": 161,
     "name": "SOLDADORA OMAHA INVERTER SMITH 120AMP",
-    "category": "TECNOLOGIA",
+    "category": "HERRAMIENTAS",
     "description": "Tecnología IGBT de última generación.\nPotencia de hasta 120A.\nSistema turboventilado para mejor refrigeración.\nProtección térmica con reinicio automático, Función Anti-Stick.",
     "price": 88999,
     "old_price": null,
@@ -808,7 +808,7 @@
   {
     "id": 160,
     "name": "PISTOLA PARA PINTAR 750W OMAHA",
-    "category": "TECNOLOGIA",
+    "category": "HERRAMIENTAS",
     "description": "✅ Depósito de 1200 ml.\n✅ 4 boquillas intercambiables.\n✅ Pulverización vertical, horizontal y circular.",
     "price": 45999,
     "old_price": null,
@@ -1796,7 +1796,7 @@
   {
     "id": 84,
     "name": "CESTO 35X45CM",
-    "category": "HOGAR",
+    "category": "ACCESORIOS",
     "description": "- Precitoc y resistente \n- ideal para tener todo organizado\n🎨Varios diseños disponibles",
     "price": 18000,
     "old_price": null,
@@ -1809,7 +1809,7 @@
   {
     "id": 83,
     "name": "SET ORGANIZADORES X3",
-    "category": "HOGAR",
+    "category": "ACCESORIOS",
     "description": "",
     "price": 24800,
     "old_price": null,
@@ -1822,7 +1822,7 @@
   {
     "id": 82,
     "name": "ORGANIZADOR DE ROPA",
-    "category": "HOGAR",
+    "category": "ACCESORIOS",
     "description": "✨ Organizador práctico que ayuda a mantener tu habitación ordenada .\n✨ Ideales para prendas pequeñas, como ropa interior, medias buzos etc",
     "price": 16600,
     "old_price": null,
